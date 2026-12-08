@@ -14,7 +14,7 @@ import { selectVariant } from "@/lib/spintax";
 import { CONTENT_PACK, renderTemplate } from "@/lib/content";
 import Footer from "@/components/Footer";
 
-export const revalidate = 3600;
+export const revalidate = 604800; // 7 days edge cache
 export const dynamicParams = true;
 
 interface Props {
